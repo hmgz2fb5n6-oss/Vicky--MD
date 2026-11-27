@@ -1,0 +1,11 @@
+name": "vicky-md",
+  "version": "1.0.0",
+  "description": "VICKY-MD WhatsApp Bot",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "6.7.18",
+    "express": "^4.21.2
